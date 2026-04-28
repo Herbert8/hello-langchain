@@ -17,10 +17,12 @@ def main():
     # model: 使用 gemma4 模型（需要先用 ollama pull gemma4 下载）
     # 创建一个 LLM 实例，连接到本地的 Ollama 服务
     # base_url: Ollama 的默认地址是 http://localhost:11434
-    # model: 使用 gemma4 模型（需要先用 ollama pull gemma4 下载）
+    # model: 使用 gemma4 模型
+    # reasoning=False: 禁用深度思考模式，直接输出答案
     llm = OllamaLLM(
-        base_url="http://localhost:11434",  # 本地 Ollama 服务地址
-        model="gemma4:26b-a4b-it-q4_K_M"                       # 指定使用的模型
+        base_url="http://localhost:11434",
+        model="gemma4:26b-a4b-it-q4_K_M",
+        reasoning=False  # 禁用深度思考模式
     )
 
     # 打印正在使用的模型信息

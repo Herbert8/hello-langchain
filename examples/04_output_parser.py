@@ -18,7 +18,11 @@ from pydantic import BaseModel, Field
 
 
 def main():
-    llm = OllamaLLM(base_url="http://localhost:11434", model="gemma4:26b-a4b-it-q4_K_M")
+    llm = OllamaLLM(
+        base_url="http://localhost:11434",
+        model="gemma4:26b-a4b-it-q4_K_M",
+        reasoning=False  # 禁用深度思考模式
+    )
 
     print("=" * 60)
     print("示例 1: CommaSeparatedListOutputParser - 解析逗号分隔列表")

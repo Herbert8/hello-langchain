@@ -18,7 +18,11 @@ def main():
     print("=" * 60)
 
     # 创建模型
-    llm = OllamaLLM(base_url="http://localhost:11434", model="gemma4:26b-a4b-it-q4_K_M")
+    llm = OllamaLLM(
+        base_url="http://localhost:11434",
+        model="gemma4:26b-a4b-it-q4_K_M",
+        reasoning=False  # 禁用深度思考模式
+    )
 
     # 创建提示词模板
     prompt = PromptTemplate.from_template(
