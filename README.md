@@ -63,13 +63,13 @@ Ollama 是一个本地运行大模型工具。访问 [ollama.com](https://ollama
 ### 2. 拉取 gemma4 模型
 
 ```bash
-ollama pull gemma4
+ollama pull gemma4:26b-a4b-it-q4_K_M
 ```
 
 ### 3. 验证 Ollama 运行
 
 ```bash
-ollama run gemma4 "你好"
+ollama run gemma4:26b-a4b-it-q4_K_M "你好"
 ```
 
 ## 安装依赖
@@ -115,7 +115,7 @@ uv run examples/05_memory_chain.py
 ```python
 from langchain_ollama import OllamaLLM
 
-llm = OllamaLLM(base_url="http://localhost:11434", model="gemma4")
+llm = OllamaLLM(base_url="http://localhost:11434", model="gemma4:26b-a4b-it-q4_K_M")
 response = llm.invoke("什么是 LangChain？")
 ```
 

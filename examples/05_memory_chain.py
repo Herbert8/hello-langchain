@@ -16,7 +16,7 @@ from langchain_classic.memory import ConversationBufferMemory
 
 
 def main():
-    llm = OllamaLLM(base_url="http://localhost:11434", model="gemma4")
+    llm = OllamaLLM(base_url="http://localhost:11434", model="gemma4:26b-a4b-it-q4_K_M")
 
     print("=" * 60)
     print("示例 1: 无记忆的对话 - 每次都是独立的")

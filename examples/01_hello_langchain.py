@@ -20,7 +20,7 @@ def main():
     # model: 使用 gemma4 模型（需要先用 ollama pull gemma4 下载）
     llm = OllamaLLM(
         base_url="http://localhost:11434",  # 本地 Ollama 服务地址
-        model="gemma4"                       # 指定使用的模型
+        model="gemma4:26b-a4b-it-q4_K_M"                       # 指定使用的模型
     )
 
     # 打印正在使用的模型信息
